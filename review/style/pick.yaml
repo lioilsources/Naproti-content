@@ -1,0 +1,17 @@
+# Farma style pick (S0 -> S1). Picked by Ol1n on 2026-12-02.
+style: k4
+name: patchwork
+sheet: review/style-s1/k4.webp
+board_sheet: review/style-s1/topdown/k4.webp
+figure: "plush toy sewn from mismatched cotton fabric scraps (floral, gingham), visible seams and buttons"
+flat: "embroidered patch, thick satin stitch, merrowed rolled border"
+board: "code-composed top-down board (tools/s1/board.py) from k4 textures: gingham light, calico dark, wood table"
+sources:
+  figure: review/style-s1/src/k4_figure_s1.rgba.png
+  flat: review/style-s1/src/k4_flat_s1.png
+  board: review/style-s1/src/k4_board_s9.png
+  textures: review/style-s1/tex/
+prompts: tools/s1/gen_s1.py, tools/s1/gen_tex.py
+models:
+  image: Qwen-Image (Apache-2.0)
+  cutout: BiRefNet (MIT)
