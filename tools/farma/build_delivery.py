@@ -17,10 +17,13 @@ QWEN = "qwen-image"
 LIC = {"qwen-image": {"commercial": True, "url": "https://huggingface.co/Qwen/Qwen-Image",
                       "note": "Apache-2.0, outputs may ship in a paid app"},
        "birefnet": {"commercial": True, "url": "https://github.com/ZhengPeng7/BiRefNet", "note": "MIT"},
+       "ace-step": {"commercial": True, "url": "https://huggingface.co/ACE-Step/ACE-Step-v1-3.5B",
+                    "note": "Apache-2.0"},
        "code": {"commercial": True, "url": "https://github.com/lioilsources/Naproti-content",
                 "note": "drawn by tools/ in this repo"}}
 PROPS = {"ball": "mic", "puck": "puk", "bat": "palka", "marble": "kulicka", "stone": "kamen", "can": "plechovka",
          "fish_s": "ryba_s", "fish_m": "ryba_m", "fish_l": "ryba_l"}
+MUSIC_SEED = 3
 PROP_SEED = {**{k: 1 for k in PROPS}, "puck": 4, "stone": 3, "marble": 3, "bat": 3, "can": 3}
 
 
@@ -113,6 +116,10 @@ def main(raw, tdir, root):
         im.save(d / f"board/{name}.png")
         files[f"board/{name}.png"] = {"model": QWEN, "workflow": "farma-texture-v1 + tools/farma/build_delivery.py",
                                       "seed": 1, "license": "qwen-image"}
+    for a in sorted((d / "audio").glob("*.ogg")) if (d / "audio").exists() else []:
+        files[f"audio/{a.name}"] = ({"model": "ace-step-v1-3.5b", "workflow": "tools/audio/music_run.py + loop crossfade",
+                                     "seed": MUSIC_SEED, "license": "ace-step"} if a.stem == "music" else
+                                    {"model": "none", "workflow": "tools/audio/sfx.py", "seed": 7, "license": "code"})
     (d / "SOURCES.yaml").write_text(yaml.safe_dump({"licenses": LIC, "files": files}, allow_unicode=True,
                                                    sort_keys=False))
     print(d, len(files), "files")

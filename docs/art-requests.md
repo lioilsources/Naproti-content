@@ -94,6 +94,7 @@ Asi 900 vět na jazyk (texty dodá kódovací session v `i18n/`), jméno souboru
 |---|---|
 | 0 style check Farmy | hotovo: k4 patchwork (Ol1n 2026-12-02), `review/style/pick.yaml` |
 | 1 Farma L1 | hotovo: 14 postav (figurka + portrét), deska, předměty; QA bez chyb; `pack-farma-1` (1x 1,2 MB, 2x 2,5 MB) |
-| 1 Farma audio | čeká: zvuky a hudba (ACE-Step), hlas a žvatlání čekají na volbu TTS |
+| 1 Farma audio | hotovo v dodávce: 7 zvuků kódem (`tools/audio/sfx.py`), hudba 60 s smyčka (ACE-Step); vyjde v `pack-farma-2` |
+| 5 hlas Sovy a žvatlání | hotovo v dodávce: cs Piper Kasandra, en Kokoro bf_emma, 14 vět; žvatlání 6 × 12 (Kokoro); QA bez chyb |
 | 2 Farma L2 klipy | todo |
 | 3–5 | todo |
