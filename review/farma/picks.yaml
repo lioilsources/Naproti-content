@@ -1,0 +1,46 @@
+style: k4
+figures:
+  ovecka: v1_s1
+  kuzlatko: v1_s2
+  byk: v1_s3
+  pes: v1_s1
+  kravicka: v1_s1
+  kohout: v1_s2
+  lisak_malo: v1_s1
+  lasicka: v1_s1
+  jezevec: v1_s1
+  vrana: v1_s2
+  liska: v1_s1
+  lis: v1_s4
+  krtecek: v1_s1
+  snek: v1_s1
+portraits:
+  ovecka: flat_s3
+  kuzlatko: flat_s3
+  byk: flat_s4
+  pes: flat_s1
+  kravicka: flat_s4
+  kohout: flat_s4
+  lisak_malo: flat_s4
+  lasicka: flat_s4
+  jezevec: flat_s4
+  vrana: flat_s3
+  liska: flat_s1
+  lis: flat_s4
+  krtecek: flat_s4
+  snek: flat_s1
+props:
+  ball: 1
+  puck: 4
+  stone: 3
+  marble: 3
+  bat: 3
+  can: 3
+  fish_s: 1
+  fish_m: 1
+  fish_l: 1
+notes:
+- figure = front view v1; raw ids <id>_<v>_s<seed>
+- portrait = embroidered patch cut out and placed on the team color
+- byk and lis redone (byk looked like kravicka; lis resembled an existing film character)
+- flat seeds 3-4 sometimes show playing-card pips; only clean ones picked
