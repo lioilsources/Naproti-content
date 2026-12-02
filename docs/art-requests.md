@@ -92,5 +92,8 @@ Asi 900 vět na jazyk (texty dodá kódovací session v `i18n/`), jméno souboru
 
 | Krok | Stav |
 |---|---|
-| 0 style check Farmy | styl vybírá @L40S sám (Ol1n: kterýkoli je v pořádku) |
-| 1–5 | todo |
+| 0 style check Farmy | hotovo: k4 patchwork (Ol1n 2026-12-02), `review/style/pick.yaml` |
+| 1 Farma L1 | hotovo: 14 postav (figurka + portrét), deska, předměty; QA bez chyb; `pack-farma-1` (1x 1,2 MB, 2x 2,5 MB) |
+| 1 Farma audio | čeká: zvuky a hudba (ACE-Step), hlas a žvatlání čekají na volbu TTS |
+| 2 Farma L2 klipy | todo |
+| 3–5 | todo |

@@ -1,0 +1,20 @@
+# Farma cast (specs/art-delivery.md v3). Style: k4 patchwork (review/style/pick.yaml).
+world: farma
+teams: {a: {color: "#F2EDE4"}, b: {color: "#D2553F"}}
+materials: {board: látka, edge: dřevo}
+neutral_color: "#C9BFAE"   # portrait background for critter and racer (no team)
+cast:
+  - {id: ovecka,     team: a, role: pawn,    voice: maly,     desc: ovečka, kudrnatá vlna}
+  - {id: kuzlatko,   team: a, role: runner,  voice: pisklavy, desc: kůzle, skáče}
+  - {id: byk,        team: a, role: heavy,   voice: velky,    desc: býček, silák, dobrák}
+  - {id: pes,        team: a, role: sage,    voice: brucoun,  desc: ovčácký pes, moudrý}
+  - {id: kravicka,   team: a, role: queen,   voice: maly,     desc: kravička s kytičkou}
+  - {id: kohout,     team: a, role: king,    voice: velky,    desc: kohout, hrdý hřeben}
+  - {id: lisak_malo, team: b, role: pawn,    voice: pisklavy, desc: malé lištičky z bandy}
+  - {id: lasicka,    team: b, role: runner,  voice: pisklavy, desc: lasička, mrštná}
+  - {id: jezevec,    team: b, role: heavy,   voice: brucoun,  desc: jezevec, bručoun}
+  - {id: vrana,      team: b, role: sage,    voice: robot,    desc: vrána, chytrá}
+  - {id: liska,      team: b, role: queen,   voice: maly,     desc: liška, šibalka}
+  - {id: lis,        team: b, role: king,    voice: velky,    desc: lišák, šéf bandy}
+  - {id: krtecek,    team: "", role: critter, voice: brucoun, desc: vylézá v Krtkovi}
+  - {id: snek,       team: "", role: racer,   voice: bublavy, desc: šnek}

@@ -5,3 +5,5 @@
 /packs/
 /raw/
 *.mp4
+/run/
+__pycache__/
