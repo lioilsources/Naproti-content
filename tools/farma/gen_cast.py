@@ -35,12 +35,13 @@ CAST = [  # id, team, description
     ("snek", "-", "little snail with a round patchwork spiral shell, friendly eye stalks"),
 ]
 
-with open("farma.jsonl", "w") as f:
-    for cid, team, who in CAST:
-        t = TEAM[team]
-        for i, pose in enumerate(POSES):
-            f.write(json.dumps({"id": f"{cid}_v{i+1}", "group": "figure", "width": 1024, "height": 1024,
-                                "seeds": [1, 2], "negative": NEG,
-                                "prompt": FIG.format(who=who, pose=pose, style=STYLE_FIG.format(team=t))}) + "\n")
-        f.write(json.dumps({"id": f"{cid}_flat", "group": "backdrop", "width": 896, "height": 1232, "seeds": [1, 2],
-                            "negative": NEG, "prompt": FLAT.format(who=who, style=STYLE_FLAT.format(team=t))}) + "\n")
+if __name__ == "__main__":
+    with open("farma.jsonl", "w") as f:
+        for cid, team, who in CAST:
+            t = TEAM[team]
+            for i, pose in enumerate(POSES):
+                f.write(json.dumps({"id": f"{cid}_v{i+1}", "group": "figure", "width": 1024, "height": 1024,
+                                    "seeds": [1, 2], "negative": NEG,
+                                    "prompt": FIG.format(who=who, pose=pose, style=STYLE_FIG.format(team=t))}) + "\n")
+            f.write(json.dumps({"id": f"{cid}_flat", "group": "backdrop", "width": 896, "height": 1232, "seeds": [1, 2],
+                                "negative": NEG, "prompt": FLAT.format(who=who, style=STYLE_FLAT.format(team=t))}) + "\n")
