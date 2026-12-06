@@ -1,0 +1,82 @@
+# hrad cast (specs/art-delivery.md v3). Style: k4 patchwork, same as farma. Source: tools/worlds/worlds.py
+world: hrad
+teams:
+  a:
+    color: '#EDE6F5'
+  b:
+    color: '#3F8F5A'
+materials:
+  board: kámen
+  edge: praporce
+neutral_color: '#C9BFAE'
+cast:
+- id: mysak
+  team: a
+  role: pawn
+  voice: maly
+  desc: myšák panoš
+- id: mys_posel
+  team: a
+  role: runner
+  voice: pisklavy
+  desc: myší posel, rychlík
+- id: mys_rytir
+  team: a
+  role: heavy
+  voice: velky
+  desc: myší rytíř, silák
+- id: mys_mudrc
+  team: a
+  role: sage
+  voice: brucoun
+  desc: myší mudrc, moudrý
+- id: mys_kralovna
+  team: a
+  role: queen
+  voice: maly
+  desc: myší královna
+- id: mys_kral
+  team: a
+  role: king
+  voice: velky
+  desc: myší král
+- id: dracek
+  team: b
+  role: pawn
+  voice: maly
+  desc: dráček z bandy
+- id: jesterka
+  team: b
+  role: runner
+  voice: pisklavy
+  desc: ještěrka, mrštná
+- id: drak_velky
+  team: b
+  role: heavy
+  voice: velky
+  desc: drak, bručoun
+- id: drak_moudry
+  team: b
+  role: sage
+  voice: brucoun
+  desc: drak, chytrý
+- id: drakyne
+  team: b
+  role: queen
+  voice: maly
+  desc: drakyně, šibalka
+- id: drak_sef
+  team: b
+  role: king
+  voice: velky
+  desc: drak, šéf bandy
+- id: strasidylko
+  team: ''
+  role: critter
+  voice: pisklavy
+  desc: strašidýlko, vykukuje
+- id: slimak_hrad
+  team: ''
+  role: racer
+  voice: bublavy
+  desc: šnek rytíř, závodník

@@ -1,0 +1,39 @@
+{
+  "world": "led",
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "tiers": {
+    "lumik": "L1",
+    "medved_sef": "L1",
+    "medved_velky": "L1",
+    "medvedice": "L1",
+    "medvidek": "L1",
+    "mroz": "L1",
+    "polarni_liska": "L1",
+    "sob": "L1",
+    "tucnacek": "L1",
+    "tucnacice": "L1",
+    "tucnak_klouz": "L1",
+    "tucnak_kral": "L1",
+    "tucnak_moudry": "L1",
+    "tulenik": "L1"
+  },
+  "portraits": {
+    "lumik": "L1",
+    "medved_sef": "L1",
+    "medved_velky": "L1",
+    "medvedice": "L1",
+    "medvidek": "L1",
+    "mroz": "L1",
+    "polarni_liska": "L1",
+    "sob": "L1",
+    "tucnacek": "L1",
+    "tucnacice": "L1",
+    "tucnak_klouz": "L1",
+    "tucnak_kral": "L1",
+    "tucnak_moudry": "L1",
+    "tulenik": "L1"
+  },
+  "findings": null
+}

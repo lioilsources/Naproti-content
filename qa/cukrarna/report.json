@@ -1,0 +1,39 @@
+{
+  "world": "cukrarna",
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "tiers": {
+    "babovka": "L1",
+    "bonbon": "L1",
+    "bonbon_sef": "L1",
+    "cokolada": "L1",
+    "dort": "L1",
+    "dort_kral": "L1",
+    "dortice": "L1",
+    "gumovy_medved": "L1",
+    "lizatko": "L1",
+    "makronka": "L1",
+    "muffin": "L1",
+    "pendrek": "L1",
+    "slimak_cukr": "L1",
+    "zele": "L1"
+  },
+  "portraits": {
+    "babovka": "L1",
+    "bonbon": "L1",
+    "bonbon_sef": "L1",
+    "cokolada": "L1",
+    "dort": "L1",
+    "dort_kral": "L1",
+    "dortice": "L1",
+    "gumovy_medved": "L1",
+    "lizatko": "L1",
+    "makronka": "L1",
+    "muffin": "L1",
+    "pendrek": "L1",
+    "slimak_cukr": "L1",
+    "zele": "L1"
+  },
+  "findings": null
+}

@@ -1,0 +1,82 @@
+# dzungle cast (specs/art-delivery.md v3). Style: k4 patchwork, same as farma. Source: tools/worlds/worlds.py
+world: dzungle
+teams:
+  a:
+    color: '#F4E3B1'
+  b:
+    color: '#E07A2E'
+materials:
+  board: listy
+  edge: bambus
+neutral_color: '#C9BFAE'
+cast:
+- id: opicka
+  team: a
+  role: pawn
+  voice: maly
+  desc: opička
+- id: papousek
+  team: a
+  role: runner
+  voice: pisklavy
+  desc: papoušek, rychlík
+- id: gorila
+  team: a
+  role: heavy
+  voice: velky
+  desc: gorila, silák, dobrák
+- id: orangutan
+  team: a
+  role: sage
+  voice: brucoun
+  desc: orangutan, moudrý
+- id: ara
+  team: a
+  role: queen
+  voice: maly
+  desc: ara, papouščí dáma
+- id: kakadu
+  team: a
+  role: king
+  voice: velky
+  desc: kakadu, hrdý chochol
+- id: tygrik
+  team: b
+  role: pawn
+  voice: maly
+  desc: tygříček z bandy
+- id: ocelot
+  team: b
+  role: runner
+  voice: pisklavy
+  desc: ocelot, mrštný
+- id: tygr
+  team: b
+  role: heavy
+  voice: velky
+  desc: tygr, bručoun
+- id: panter
+  team: b
+  role: sage
+  voice: brucoun
+  desc: panter, chytrý
+- id: tygrice
+  team: b
+  role: queen
+  voice: maly
+  desc: tygřice, šibalka
+- id: tygr_sef
+  team: b
+  role: king
+  voice: velky
+  desc: tygr, šéf bandy
+- id: zabka
+  team: ''
+  role: critter
+  voice: bublavy
+  desc: žabka, vykukuje
+- id: lenochod
+  team: ''
+  role: racer
+  voice: brucoun
+  desc: lenochod, závodník
