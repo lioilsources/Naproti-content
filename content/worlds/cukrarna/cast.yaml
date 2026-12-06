@@ -1,0 +1,82 @@
+# cukrarna cast (specs/art-delivery.md v3). Style: k4 patchwork, same as farma. Source: tools/worlds/worlds.py
+world: cukrarna
+teams:
+  a:
+    color: '#FBE4EC'
+  b:
+    color: '#6FC6D9'
+materials:
+  board: poleva
+  edge: oplatka
+neutral_color: '#C9BFAE'
+cast:
+- id: muffin
+  team: a
+  role: pawn
+  voice: maly
+  desc: muffinek
+- id: makronka
+  team: a
+  role: runner
+  voice: pisklavy
+  desc: makronka, rychlík
+- id: dort
+  team: a
+  role: heavy
+  voice: velky
+  desc: dort, silák, dobrák
+- id: babovka
+  team: a
+  role: sage
+  voice: brucoun
+  desc: bábovka, moudrá
+- id: dortice
+  team: a
+  role: queen
+  voice: maly
+  desc: dortíková dáma
+- id: dort_kral
+  team: a
+  role: king
+  voice: velky
+  desc: dortový král
+- id: bonbon
+  team: b
+  role: pawn
+  voice: maly
+  desc: bonbónek z bandy
+- id: zele
+  team: b
+  role: runner
+  voice: pisklavy
+  desc: želé, mrštné
+- id: lizatko
+  team: b
+  role: heavy
+  voice: velky
+  desc: lízátko, bručoun
+- id: cokolada
+  team: b
+  role: sage
+  voice: brucoun
+  desc: čokoláda, chytrá
+- id: pendrek
+  team: b
+  role: queen
+  voice: maly
+  desc: pendrek, šibal
+- id: bonbon_sef
+  team: b
+  role: king
+  voice: velky
+  desc: bonbón, šéf bandy
+- id: gumovy_medved
+  team: ''
+  role: critter
+  voice: pisklavy
+  desc: gumídek, vykukuje
+- id: slimak_cukr
+  team: ''
+  role: racer
+  voice: bublavy
+  desc: šnek skořicový, závodník

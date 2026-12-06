@@ -1,0 +1,39 @@
+{
+  "world": "ocean",
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "tiers": {
+    "chobotnice": "L1",
+    "delfinek": "L1",
+    "humr": "L1",
+    "hvezdice": "L1",
+    "konik": "L1",
+    "krab_sef": "L1",
+    "krabik": "L1",
+    "krevetka": "L1",
+    "rak": "L1",
+    "rybka": "L1",
+    "tulen": "L1",
+    "uhor": "L1",
+    "velryba": "L1",
+    "zelva": "L1"
+  },
+  "portraits": {
+    "chobotnice": "L1",
+    "delfinek": "L1",
+    "humr": "L1",
+    "hvezdice": "L1",
+    "konik": "L1",
+    "krab_sef": "L1",
+    "krabik": "L1",
+    "krevetka": "L1",
+    "rak": "L1",
+    "rybka": "L1",
+    "tulen": "L1",
+    "uhor": "L1",
+    "velryba": "L1",
+    "zelva": "L1"
+  },
+  "findings": null
+}

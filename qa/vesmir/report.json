@@ -1,0 +1,39 @@
+{
+  "world": "vesmir",
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "tiers": {
+    "kotatko": "L1",
+    "liska_kosmo": "L1",
+    "medved_kosmo": "L1",
+    "mimozem": "L1",
+    "pes_kapitan": "L1",
+    "robotek": "L1",
+    "slimak_vesmir": "L1",
+    "sova_kosmo": "L1",
+    "ufon_sef": "L1",
+    "ufon_skok": "L1",
+    "ufon_velky": "L1",
+    "ufoncik": "L1",
+    "ufonka": "L1",
+    "zajic_raketa": "L1"
+  },
+  "portraits": {
+    "kotatko": "L1",
+    "liska_kosmo": "L1",
+    "medved_kosmo": "L1",
+    "mimozem": "L1",
+    "pes_kapitan": "L1",
+    "robotek": "L1",
+    "slimak_vesmir": "L1",
+    "sova_kosmo": "L1",
+    "ufon_sef": "L1",
+    "ufon_skok": "L1",
+    "ufon_velky": "L1",
+    "ufoncik": "L1",
+    "ufonka": "L1",
+    "zajic_raketa": "L1"
+  },
+  "findings": null
+}

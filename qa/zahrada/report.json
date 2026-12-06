@@ -1,0 +1,39 @@
+{
+  "world": "zahrada",
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "tiers": {
+    "beruska": "L1",
+    "chroust": "L1",
+    "cmelak": "L1",
+    "cvrcek": "L1",
+    "motyl": "L1",
+    "mravenec_moudry": "L1",
+    "mravenec_sef": "L1",
+    "mravenecek": "L1",
+    "rohac": "L1",
+    "slunecko": "L1",
+    "snek_zahrada": "L1",
+    "vcela_kralovna": "L1",
+    "vcelka": "L1",
+    "zizala": "L1"
+  },
+  "portraits": {
+    "beruska": "L1",
+    "chroust": "L1",
+    "cmelak": "L1",
+    "cvrcek": "L1",
+    "motyl": "L1",
+    "mravenec_moudry": "L1",
+    "mravenec_sef": "L1",
+    "mravenecek": "L1",
+    "rohac": "L1",
+    "slunecko": "L1",
+    "snek_zahrada": "L1",
+    "vcela_kralovna": "L1",
+    "vcelka": "L1",
+    "zizala": "L1"
+  },
+  "findings": null
+}

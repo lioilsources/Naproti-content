@@ -1,0 +1,39 @@
+{
+  "world": "hrad",
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "tiers": {
+    "dracek": "L1",
+    "drak_moudry": "L1",
+    "drak_sef": "L1",
+    "drak_velky": "L1",
+    "drakyne": "L1",
+    "jesterka": "L1",
+    "mys_kral": "L1",
+    "mys_kralovna": "L1",
+    "mys_mudrc": "L1",
+    "mys_posel": "L1",
+    "mys_rytir": "L1",
+    "mysak": "L1",
+    "slimak_hrad": "L1",
+    "strasidylko": "L1"
+  },
+  "portraits": {
+    "dracek": "L1",
+    "drak_moudry": "L1",
+    "drak_sef": "L1",
+    "drak_velky": "L1",
+    "drakyne": "L1",
+    "jesterka": "L1",
+    "mys_kral": "L1",
+    "mys_kralovna": "L1",
+    "mys_mudrc": "L1",
+    "mys_posel": "L1",
+    "mys_rytir": "L1",
+    "mysak": "L1",
+    "slimak_hrad": "L1",
+    "strasidylko": "L1"
+  },
+  "findings": null
+}

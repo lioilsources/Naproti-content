@@ -1,0 +1,82 @@
+# vesmir cast (specs/art-delivery.md v3). Style: k4 patchwork, same as farma. Source: tools/worlds/worlds.py
+world: vesmir
+teams:
+  a:
+    color: '#E6EBF5'
+  b:
+    color: '#7FC241'
+materials:
+  board: kov
+  edge: hvězdy
+neutral_color: '#C9BFAE'
+cast:
+- id: kotatko
+  team: a
+  role: pawn
+  voice: maly
+  desc: koťátko kosmonaut
+- id: zajic_raketa
+  team: a
+  role: runner
+  voice: pisklavy
+  desc: zajíček s raketou, rychlík
+- id: medved_kosmo
+  team: a
+  role: heavy
+  voice: velky
+  desc: medvěd kosmonaut, silák
+- id: sova_kosmo
+  team: a
+  role: sage
+  voice: brucoun
+  desc: sova hvězdářka, moudrá
+- id: liska_kosmo
+  team: a
+  role: queen
+  voice: maly
+  desc: liška, velitelka
+- id: pes_kapitan
+  team: a
+  role: king
+  voice: velky
+  desc: pes, kapitán lodi
+- id: ufoncik
+  team: b
+  role: pawn
+  voice: maly
+  desc: ufončík z bandy
+- id: ufon_skok
+  team: b
+  role: runner
+  voice: pisklavy
+  desc: ufoun skokan, mrštný
+- id: ufon_velky
+  team: b
+  role: heavy
+  voice: velky
+  desc: velký ufoun, bručoun
+- id: robotek
+  team: b
+  role: sage
+  voice: brucoun
+  desc: robůtek, chytrý
+- id: ufonka
+  team: b
+  role: queen
+  voice: maly
+  desc: ufonka, šibalka
+- id: ufon_sef
+  team: b
+  role: king
+  voice: velky
+  desc: ufoun, šéf bandy
+- id: mimozem
+  team: ''
+  role: critter
+  voice: robot
+  desc: mimozemšťánek z kráteru
+- id: slimak_vesmir
+  team: ''
+  role: racer
+  voice: bublavy
+  desc: vesmírný šnek, závodník

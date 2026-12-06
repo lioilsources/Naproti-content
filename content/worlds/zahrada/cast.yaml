@@ -1,0 +1,82 @@
+# zahrada cast (specs/art-delivery.md v3). Style: k4 patchwork, same as farma. Source: tools/worlds/worlds.py
+world: zahrada
+teams:
+  a:
+    color: '#FBEFD0'
+  b:
+    color: '#6B4A35'
+materials:
+  board: tráva
+  edge: květy
+neutral_color: '#C9BFAE'
+cast:
+- id: beruska
+  team: a
+  role: pawn
+  voice: maly
+  desc: beruška
+- id: vcelka
+  team: a
+  role: runner
+  voice: pisklavy
+  desc: včelka, rychlík
+- id: cmelak
+  team: a
+  role: heavy
+  voice: velky
+  desc: čmelák, silák, dobrák
+- id: motyl
+  team: a
+  role: sage
+  voice: brucoun
+  desc: motýl, moudrý
+- id: vcela_kralovna
+  team: a
+  role: queen
+  voice: maly
+  desc: včelí královna
+- id: slunecko
+  team: a
+  role: king
+  voice: velky
+  desc: slunéčko, král
+- id: mravenecek
+  team: b
+  role: pawn
+  voice: maly
+  desc: mraveneček z bandy
+- id: cvrcek
+  team: b
+  role: runner
+  voice: pisklavy
+  desc: cvrček, mrštný
+- id: chroust
+  team: b
+  role: heavy
+  voice: velky
+  desc: chroust, bručoun
+- id: mravenec_moudry
+  team: b
+  role: sage
+  voice: brucoun
+  desc: mravenec, chytrý
+- id: rohac
+  team: b
+  role: queen
+  voice: maly
+  desc: roháč, šibal
+- id: mravenec_sef
+  team: b
+  role: king
+  voice: velky
+  desc: mravenec, šéf bandy
+- id: zizala
+  team: ''
+  role: critter
+  voice: brucoun
+  desc: žížala, vykukuje
+- id: snek_zahrada
+  team: ''
+  role: racer
+  voice: bublavy
+  desc: zahradní šnek, závodník

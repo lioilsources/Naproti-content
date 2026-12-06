@@ -1,0 +1,82 @@
+# ocean cast (specs/art-delivery.md v3). Style: k4 patchwork, same as farma. Source: tools/worlds/worlds.py
+world: ocean
+teams:
+  a:
+    color: '#DDF1EE'
+  b:
+    color: '#E4573D'
+materials:
+  board: písek
+  edge: mušle
+neutral_color: '#C9BFAE'
+cast:
+- id: rybka
+  team: a
+  role: pawn
+  voice: maly
+  desc: rybka
+- id: delfinek
+  team: a
+  role: runner
+  voice: pisklavy
+  desc: delfínek, rychlík
+- id: zelva
+  team: a
+  role: heavy
+  voice: velky
+  desc: želva, silák, dobrák
+- id: tulen
+  team: a
+  role: sage
+  voice: brucoun
+  desc: tuleň, moudrý
+- id: konik
+  team: a
+  role: queen
+  voice: maly
+  desc: koníček, mořská dáma
+- id: velryba
+  team: a
+  role: king
+  voice: velky
+  desc: velryba, hrdá
+- id: krabik
+  team: b
+  role: pawn
+  voice: maly
+  desc: krabík z bandy
+- id: krevetka
+  team: b
+  role: runner
+  voice: pisklavy
+  desc: krevetka, mrštná
+- id: humr
+  team: b
+  role: heavy
+  voice: velky
+  desc: humr, bručoun
+- id: chobotnice
+  team: b
+  role: sage
+  voice: brucoun
+  desc: chobotnice, chytrá
+- id: rak
+  team: b
+  role: queen
+  voice: maly
+  desc: krab poustevník, šibal
+- id: krab_sef
+  team: b
+  role: king
+  voice: velky
+  desc: krab, šéf bandy
+- id: uhor
+  team: ''
+  role: critter
+  voice: brucoun
+  desc: úhoř, vykukuje
+- id: hvezdice
+  team: ''
+  role: racer
+  voice: bublavy
+  desc: hvězdice, závodnice

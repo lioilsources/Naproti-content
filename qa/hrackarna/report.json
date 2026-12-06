@@ -1,0 +1,39 @@
+{
+  "world": "hrackarna",
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "tiers": {
+    "auticko": "L1",
+    "balerina": "L1",
+    "cert_krabicka": "L1",
+    "hadrova_panenka": "L1",
+    "navijeci_mys": "L1",
+    "plys_medved": "L1",
+    "plys_slon": "L1",
+    "plys_sova": "L1",
+    "plys_zajic": "L1",
+    "plysacek": "L1",
+    "tin_ptacek": "L1",
+    "tin_robot": "L1",
+    "vojacek_sef": "L1",
+    "zabka_klic": "L1"
+  },
+  "portraits": {
+    "auticko": "L1",
+    "balerina": "L1",
+    "cert_krabicka": "L1",
+    "hadrova_panenka": "L1",
+    "navijeci_mys": "L1",
+    "plys_medved": "L1",
+    "plys_slon": "L1",
+    "plys_sova": "L1",
+    "plys_zajic": "L1",
+    "plysacek": "L1",
+    "tin_ptacek": "L1",
+    "tin_robot": "L1",
+    "vojacek_sef": "L1",
+    "zabka_klic": "L1"
+  },
+  "findings": null
+}

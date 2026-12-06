@@ -1,0 +1,82 @@
+# hrackarna cast (specs/art-delivery.md v3). Style: k4 patchwork, same as farma. Source: tools/worlds/worlds.py
+world: hrackarna
+teams:
+  a:
+    color: '#F6E7D8'
+  b:
+    color: '#D23C3C'
+materials:
+  board: dřevo
+  edge: látka
+neutral_color: '#C9BFAE'
+cast:
+- id: plysacek
+  team: a
+  role: pawn
+  voice: maly
+  desc: plyšáček
+- id: plys_zajic
+  team: a
+  role: runner
+  voice: pisklavy
+  desc: plyšový zajíc, rychlík
+- id: plys_slon
+  team: a
+  role: heavy
+  voice: velky
+  desc: plyšový slon, silák
+- id: plys_sova
+  team: a
+  role: sage
+  voice: brucoun
+  desc: plyšová sova, moudrá
+- id: hadrova_panenka
+  team: a
+  role: queen
+  voice: maly
+  desc: hadrová panenka, dáma
+- id: plys_medved
+  team: a
+  role: king
+  voice: velky
+  desc: plyšový medvěd, král
+- id: navijeci_mys
+  team: b
+  role: pawn
+  voice: maly
+  desc: natahovací myška z bandy
+- id: zabka_klic
+  team: b
+  role: runner
+  voice: pisklavy
+  desc: natahovací žabka, mrštná
+- id: tin_robot
+  team: b
+  role: heavy
+  voice: velky
+  desc: plechový robot, bručoun
+- id: tin_ptacek
+  team: b
+  role: sage
+  voice: brucoun
+  desc: plechový ptáček, chytrý
+- id: balerina
+  team: b
+  role: queen
+  voice: maly
+  desc: natahovací balerína, šibalka
+- id: vojacek_sef
+  team: b
+  role: king
+  voice: velky
+  desc: plechový bubeník, šéf bandy
+- id: cert_krabicka
+  team: ''
+  role: critter
+  voice: pisklavy
+  desc: čertík z krabičky
+- id: auticko
+  team: ''
+  role: racer
+  voice: robot
+  desc: dřevěné autíčko, závodník

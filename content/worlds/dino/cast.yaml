@@ -1,0 +1,82 @@
+# dino cast (specs/art-delivery.md v3). Style: k4 patchwork, same as farma. Source: tools/worlds/worlds.py
+world: dino
+teams:
+  a:
+    color: '#E3EDC9'
+  b:
+    color: '#C2462F'
+materials:
+  board: kámen
+  edge: kapradí
+neutral_color: '#C9BFAE'
+cast:
+- id: dino_mimino
+  team: a
+  role: pawn
+  voice: maly
+  desc: dinomimino
+- id: parasaur
+  team: a
+  role: runner
+  voice: pisklavy
+  desc: parasaurus, rychlík
+- id: triceratops
+  team: a
+  role: heavy
+  voice: velky
+  desc: triceratops, silák, dobrák
+- id: stegosaur
+  team: a
+  role: sage
+  voice: brucoun
+  desc: stegosaurus, moudrý
+- id: brontosaurka
+  team: a
+  role: queen
+  voice: maly
+  desc: brontosaurka, dáma
+- id: brachio
+  team: a
+  role: king
+  voice: velky
+  desc: brachiosaurus, hrdý
+- id: raptorek
+  team: b
+  role: pawn
+  voice: maly
+  desc: raptorek z bandy
+- id: kompso
+  team: b
+  role: runner
+  voice: pisklavy
+  desc: kompsognátek, mrštný
+- id: ankylo
+  team: b
+  role: heavy
+  voice: velky
+  desc: ankylosaurus, bručoun
+- id: pterodaktyl
+  team: b
+  role: sage
+  voice: brucoun
+  desc: pterodaktyl, chytrý
+- id: raptorka
+  team: b
+  role: queen
+  voice: maly
+  desc: raptorka, šibalka
+- id: rex_sef
+  team: b
+  role: king
+  voice: velky
+  desc: T-rex, šéf bandy
+- id: vejce
+  team: ''
+  role: critter
+  voice: pisklavy
+  desc: dinomládě z vajíčka
+- id: zelva_dino
+  team: ''
+  role: racer
+  voice: brucoun
+  desc: pravěká želva, závodnice

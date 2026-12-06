@@ -1,0 +1,82 @@
+# led cast (specs/art-delivery.md v3). Style: k4 patchwork, same as farma. Source: tools/worlds/worlds.py
+world: led
+teams:
+  a:
+    color: '#EAF4FB'
+  b:
+    color: '#3C6EB4'
+materials:
+  board: led
+  edge: sníh
+neutral_color: '#C9BFAE'
+cast:
+- id: tucnacek
+  team: a
+  role: pawn
+  voice: maly
+  desc: tučňáček
+- id: tucnak_klouz
+  team: a
+  role: runner
+  voice: pisklavy
+  desc: tučňák klouzač, rychlík
+- id: mroz
+  team: a
+  role: heavy
+  voice: velky
+  desc: mrož, silák, dobrák
+- id: tucnak_moudry
+  team: a
+  role: sage
+  voice: brucoun
+  desc: tučňák, moudrý
+- id: tucnacice
+  team: a
+  role: queen
+  voice: maly
+  desc: tučňačice, dáma
+- id: tucnak_kral
+  team: a
+  role: king
+  voice: velky
+  desc: tučňák král
+- id: medvidek
+  team: b
+  role: pawn
+  voice: maly
+  desc: medvídek z bandy
+- id: polarni_liska
+  team: b
+  role: runner
+  voice: pisklavy
+  desc: polární liška, mrštná
+- id: medved_velky
+  team: b
+  role: heavy
+  voice: velky
+  desc: lední medvěd, bručoun
+- id: sob
+  team: b
+  role: sage
+  voice: brucoun
+  desc: sob, chytrý
+- id: medvedice
+  team: b
+  role: queen
+  voice: maly
+  desc: medvědice, šibalka
+- id: medved_sef
+  team: b
+  role: king
+  voice: velky
+  desc: medvěd, šéf bandy
+- id: lumik
+  team: ''
+  role: critter
+  voice: pisklavy
+  desc: lumík, vykukuje
+- id: tulenik
+  team: ''
+  role: racer
+  voice: bublavy
+  desc: tuleňátko, závodník

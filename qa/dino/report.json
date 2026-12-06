@@ -1,0 +1,39 @@
+{
+  "world": "dino",
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "tiers": {
+    "ankylo": "L1",
+    "brachio": "L1",
+    "brontosaurka": "L1",
+    "dino_mimino": "L1",
+    "kompso": "L1",
+    "parasaur": "L1",
+    "pterodaktyl": "L1",
+    "raptorek": "L1",
+    "raptorka": "L1",
+    "rex_sef": "L1",
+    "stegosaur": "L1",
+    "triceratops": "L1",
+    "vejce": "L1",
+    "zelva_dino": "L1"
+  },
+  "portraits": {
+    "ankylo": "L1",
+    "brachio": "L1",
+    "brontosaurka": "L1",
+    "dino_mimino": "L1",
+    "kompso": "L1",
+    "parasaur": "L1",
+    "pterodaktyl": "L1",
+    "raptorek": "L1",
+    "raptorka": "L1",
+    "rex_sef": "L1",
+    "stegosaur": "L1",
+    "triceratops": "L1",
+    "vejce": "L1",
+    "zelva_dino": "L1"
+  },
+  "findings": null
+}

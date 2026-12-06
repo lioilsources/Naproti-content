@@ -1,0 +1,39 @@
+{
+  "world": "dzungle",
+  "ok": true,
+  "errors": 0,
+  "warnings": 0,
+  "tiers": {
+    "ara": "L1",
+    "gorila": "L1",
+    "kakadu": "L1",
+    "lenochod": "L1",
+    "ocelot": "L1",
+    "opicka": "L1",
+    "orangutan": "L1",
+    "panter": "L1",
+    "papousek": "L1",
+    "tygr": "L1",
+    "tygr_sef": "L1",
+    "tygrice": "L1",
+    "tygrik": "L1",
+    "zabka": "L1"
+  },
+  "portraits": {
+    "ara": "L1",
+    "gorila": "L1",
+    "kakadu": "L1",
+    "lenochod": "L1",
+    "ocelot": "L1",
+    "opicka": "L1",
+    "orangutan": "L1",
+    "panter": "L1",
+    "papousek": "L1",
+    "tygr": "L1",
+    "tygr_sef": "L1",
+    "tygrice": "L1",
+    "tygrik": "L1",
+    "zabka": "L1"
+  },
+  "findings": null
+}
