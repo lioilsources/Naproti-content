@@ -1,0 +1,11 @@
+# Guides cast (specs/art-delivery.md v4): world-independent, class A figure + large portrait. Voices: Naproti tuning.yaml.
+world: guides
+teams: {}
+materials: {}
+neutral_color: "#C9BFAE"   # portrait background (guides have no team)
+cast:
+  - {id: sova,    team: "", role: guide, voice: velky,    desc: "sova v brýlích, učí deskové hry"}
+  - {id: lisak,   team: "", role: guide, voice: pisklavy, desc: "lišák s motýlkem, učí karty (jiný než lis z Farmy)"}
+  - {id: zajic,   team: "", role: guide, voice: maly,     desc: "zajíc, učí kostky"}
+  - {id: bobr,    team: "", role: guide, voice: brucoun,  desc: "bobr s pruhovanou šálou, učí fyzikální hry"}
+  - {id: veverka, team: "", role: guide, voice: bublavy,  desc: "veverka, učí postřeh a puzzle"}
